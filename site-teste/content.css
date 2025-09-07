@@ -1,0 +1,239 @@
+@import url(base.css);
+main{
+    .first{
+        display: flex;
+        justify-content: space-between;
+        background-color: hsl(261.82deg 9.91% 78.24%);
+        width: 100%;
+        height: auto;
+
+        .text-me{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            text-align: start;
+            padding: 20px 20px;
+            margin-left: 10vw;
+
+            button{
+                background-color: hsl(4.14deg 61.7% 81.57%);
+                margin-top: 10vw;
+                border: 1px solid black;
+                border-radius: 50px;
+                height: 80px;
+                font-size: 24px;
+                cursor: pointer;
+                transition: background-color 0.6s, color 0.3s;
+
+                    a {
+                        text-decoration: none;
+                        color: black;
+                    }
+
+            }
+        
+            h1{
+                font-size: 5.2rem;
+            }
+        
+            p{
+                width: 30vw;
+                font-size: 1.8rem;
+                text-align: start;
+
+            }
+        }
+
+        
+
+
+
+        .img-me img{
+            padding: 30px 30px;
+            height: 630px;
+            width: 38vw;
+            object-fit: cover;
+            border-radius: 10vw;
+            margin-right: 4vw;
+        }
+
+    }
+   
+    .my-approach{
+        display: flex;
+        gap: 5%;
+        align-items: stretch;
+        .approach_text{
+            display: flex;
+            flex-direction: column;
+            width: 40vw;
+            justify-content: center;
+            margin-right: 14vw;
+            text-align: start;
+            gap: 50px;
+            flex: 1;
+            
+
+            h1{
+                font-size: 3.4rem;
+                
+
+            }
+            h2{
+                margin-top: 18px;
+                font-size: 2rem;
+            }
+            p{
+                font-size: 1.5rem;
+            }
+        }
+
+        .img-book{
+            height: 50vw;
+            width: 80%;
+            flex: 1;
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                border-radius: 1vw;
+            }
+        }
+    }
+
+    .case-study{
+        background-color: hsla(261.82,9.91%,78.24%,1) ;
+        .grid-case2 {
+            .card{
+                background-color: hsla(261.82,9.91%,78.24%,1);
+                border-color: black;
+                border-radius: 40px;
+            
+                h5{
+                    font-size: 28px;
+                }
+            }
+            img{
+                border-radius: 40px;
+            }
+            display: flex;
+            gap: 20vh; /* espaço entre os cards */
+            justify-content: center; /* centraliza na tela */
+            
+            flex-wrap: wrap; /* quebra para baixo se a tela for pequena */
+        }
+        
+    }
+
+    .contact{
+        
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        height: auto;
+
+        .contact-me{
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            text-align: start;
+            padding: 20px 20px;
+            margin-left: 10vw;
+
+            button{
+                background-color: hsl(4.14deg 61.7% 81.57%);
+                margin-top: 10vw;
+                border: 1px solid black;
+                border-radius: 50px;
+                height: 80px;
+                font-size: 24px;
+                cursor: pointer;
+                transition: background-color 0.6s, color 0.3s;
+
+                    a {
+                        text-decoration: none;
+                        color: black;
+                    }
+
+            }
+            
+            h1{
+                font-size: 5.2rem;
+            }
+            
+            p{
+                width: 30vw;
+                font-size: 1.8rem;
+                text-align: start;
+
+            }
+        }
+        .img-contact img{
+        padding: 30px 30px;
+        height: 630px;
+        width: 38vw;
+        object-fit: cover;
+        border-radius: 10vw;
+        margin-right: 4vw;
+        }
+    }
+}
+
+/* Responsividade para telas médias (tablets) */
+@media (max-width: 1024px) {
+    main .first,
+    main .my-approach,
+    main .contact {
+        flex-direction: column;      /* empilha os elementos */
+        align-items: center;         /* centraliza horizontalmente */
+        text-align: center;          /* centraliza textos */
+        width: 100%;
+    }
+
+    /* Textos abaixo das imagens */
+    main .first .text-me,
+    main .my-approach .approach_text,
+    main .contact .contact-me {
+        width: 90%;                  /* deixa margem lateral pequena */
+        margin: 20px 0 40px 0;       /* espaço acima e abaixo */
+        text-align: center;
+        gap: 20px;
+    }
+
+    /* Imagens de ponta a ponta */
+    main .first .img-me img,
+    main .my-approach .img-book img,
+    main .contact .img-contact img {
+        width: 100%;                 /* ocupa toda a largura */
+        height: auto;                /* mantém proporção */
+        margin: 0;
+        border-radius: 0;            /* remove bordas arredondadas grandes */
+    }
+
+    /* Ajuste de fontes para telas médias */
+    main .first .text-me h1,
+    main .my-approach .approach_text h1,
+    main .contact .contact-me h1 {
+        font-size: 3rem;
+    }
+
+    main .first .text-me p,
+    main .my-approach .approach_text p,
+    main .contact .contact-me p {
+        font-size: 1.3rem;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    main .first .text-me button,
+    main .contact .contact-me button {
+        margin: 20px auto;
+    }
+
+    /* Cards de case-study centralizados */
+    main .case-study .grid-case2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+}
